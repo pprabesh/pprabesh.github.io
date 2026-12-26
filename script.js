@@ -31,7 +31,7 @@
     $('#theme-toggle').addEventListener('click', toggleTheme);
 
     /* ---------- Typing effect ---------- */
-    const words = ['fast', 'accessible', 'pixel-perfect', 'AI-powered', 'delightful'];
+    const words = ['AI agents', 'RAG applications', 'accessible interfaces', 'production software'];
     const typed = $('#typed');
     if (!reduceMotion && typed) {
         let w = 0, i = words[0].length, deleting = true;
@@ -119,7 +119,7 @@
     /* ---------- Confetti (tiny, dependency-free) ---------- */
     function confetti() {
         if (reduceMotion) { toast('Hooray!'); return; }
-        const colors = ['#f7c948', '#f0853a', '#f2eee6', '#ffdf85', '#d9651a'];
+        const colors = ['#e3bd62', '#dd8a52', '#f3f0ea', '#c8a45c', '#b8693a'];
         for (let n = 0; n < 80; n++) {
             const p = document.createElement('span');
             const size = 6 + Math.random() * 6;
@@ -145,10 +145,10 @@
     const openUrl = sel => () => { const a = $(sel); if (a) window.open(a.href, '_blank', 'noopener'); };
     const commands = [
         { label: 'Go to Experience', run: go('#experience') },
-        { label: 'Go to Skills', run: go('#skills') },
-        { label: 'Go to Interests', run: go('#interests') },
         { label: 'Go to Projects', run: go('#projects') },
+        { label: 'Go to Skills', run: go('#skills') },
         { label: 'Go to Research & Education', run: go('#research') },
+        { label: 'Go to Interests', run: go('#interests') },
         { label: 'Go to Contact', run: go('#contact') },
         { label: 'Toggle theme', run: toggleTheme, key: 'T' },
         { label: 'Toggle inspect mode', run: toggleInspect, key: 'I' },
@@ -227,7 +227,7 @@
     /* ---------- Hello, fellow dev ---------- */
     console.log(
         '%c👋 Hey, fellow dev!%c\nPoking around the source? I like you already.\nThis site is hand-written HTML, CSS & vanilla JS — try ⌘K, "i" for inspect mode, or the Konami code.\nSay hi via the Contact section.',
-        'font: 600 16px Hanken Grotesk, sans-serif; color: #f0853a;',
+        'font: 600 16px Hanken Grotesk, sans-serif; color: #dd8a52;',
         'font: 13px/1.6 Hanken Grotesk, sans-serif;'
     );
 })();
