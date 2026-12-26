@@ -1,18 +1,22 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Prabesh Pathak — Frontend-focused Software Engineer</title>
     <meta name="description" content="Prabesh Pathak — software engineer with 6+ years building scalable web apps, specializing in frontend architecture, performance, accessibility and AI-powered interfaces.">
-    <link rel="icon" href="img/pp.png">
+    <meta name="theme-color" content="#1c1b19">
+    <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+    <link rel="icon" type="image/png" href="img/favicon-64.png" sizes="64x64">
+    <link rel="icon" type="image/png" href="img/favicon-192.png" sizes="192x192">
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500..700&family=Hanken+Grotesk:wght@400..700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
     <!-- Apply saved theme before paint to avoid a flash -->
     <script>
-        try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+        try { var t = localStorage.getItem('site-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
     </script>
 </head>
 <body>
@@ -20,7 +24,7 @@
 
     <header class="site-header">
         <nav class="nav wrap" aria-label="Primary">
-            <a href="#top" class="brand"><span class="brand-bracket">&lt;</span>Prabesh<span class="brand-bracket"> /&gt;</span></a>
+            <a href="#top" class="brand">Prabesh Pathak</a>
             <div class="nav-links">
                 <a href="#experience">Experience</a>
                 <a href="#skills">Skills</a>
@@ -43,52 +47,53 @@
 
         <!-- Intro -->
         <section class="hero" id="top">
-            <div class="hero-inner wrap">
-                <img src="img/pp.png" alt="Photo of Prabesh Pathak" class="avatar" width="128" height="128">
-                <div>
-                    <p class="eyebrow mono"><span class="status-dot" aria-hidden="true"></span>Software Engineer · Dallas, TX</p>
-                    <h1>Hi, I'm Prabesh.</h1>
-                    <p class="typed-line mono" aria-label="I build fast, accessible, delightful interfaces.">
-                        <span aria-hidden="true">I build <span id="typed" class="typed">fast</span><span class="caret"></span> interfaces.</span>
-                    </p>
-                    <p class="lead">
-                        6+ years building scalable enterprise web apps, specializing in frontend architecture,
-                        performance, accessibility and AI-powered interfaces — with a full-stack and cloud background
-                        and published research.
-                    </p>
-                    <div class="hero-actions">
-                        <a class="btn btn-primary" href="mailto:pathak.prabes@gmail.com">Say hello 👋</a>
-                        <a class="btn" href="https://github.com/pprabesh" target="_blank" rel="noopener">GitHub</a>
-                        <a class="btn" href="https://www.linkedin.com/in/pprabesh/" target="_blank" rel="noopener">LinkedIn</a>
-                    </div>
+            <div class="hero-text">
+                <h1>Hi, I'm Prabesh.</h1>
+                <p class="role">Software Engineer in Dallas, TX</p>
+                <p class="typed-line">
+                    <span class="sr-only">I build fast, accessible, delightful interfaces.</span>
+                    <span aria-hidden="true">I build <span id="typed" class="typed">fast</span><span class="caret"></span> interfaces.</span>
+                </p>
+                <p class="lead">
+                    6+ years building scalable enterprise web apps, specializing in frontend architecture,
+                    performance, accessibility and AI-powered interfaces, with a full-stack and cloud background
+                    and published research.
+                </p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="mailto:pathak.prabes@gmail.com">Say hello</a>
+                    <span class="btn-pair"><a class="btn" href="https://github.com/pprabesh" target="_blank" rel="noopener">GitHub</a><button class="copy" type="button" data-copy="https://github.com/pprabesh" data-label="GitHub link" aria-label="Copy GitHub link" title="Copy GitHub link"><svg class="i-copy" viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M5.5 5.5h8v8h-8zM10.5 5.5v-3h-8v8h3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><svg class="i-done" viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2"/></svg></button></span>
+                    <span class="btn-pair"><a class="btn" href="https://www.linkedin.com/in/pprabesh/" target="_blank" rel="noopener">LinkedIn</a><button class="copy" type="button" data-copy="https://www.linkedin.com/in/pprabesh/" data-label="LinkedIn link" aria-label="Copy LinkedIn link" title="Copy LinkedIn link"><svg class="i-copy" viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M5.5 5.5h8v8h-8zM10.5 5.5v-3h-8v8h3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><svg class="i-done" viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2"/></svg></button></span>
                 </div>
+            </div>
+            <div class="hero-photo">
+                <img src="img/portrait.webp" alt="Prabesh Pathak, wearing glasses and a grey sweater, looking to the side" width="455" height="412">
             </div>
         </section>
 
         <!-- Experience -->
         <section id="experience" class="section wrap">
-            <h2 class="section-title mono">&lt;Experience /&gt;</h2>
+            <h2 class="section-title">Experience</h2>
 
-            <ol class="timeline">
+            <ol class="jobs">
                 <li class="job">
                     <div class="job-head">
                         <div>
                             <h3>Software Development Engineer II</h3>
                             <span class="org">LivePerson (SoundHound AI) · New York, NY</span>
                         </div>
-                        <span class="date mono">Jul 2021 — Present</span>
+                        <span class="date">Jul 2021 – Present</span>
                     </div>
                     <ul class="points">
                         <li>Architected multi-threaded web messaging infrastructure, scaling the web SDK from <strong>1 to 5 concurrent conversations</strong> with isolated session state across chat, surveys and voice/video.</li>
                         <li>Led the <strong>Backbone.js → Vue 3</strong> migration of core modules with reusable components and Jest/Playwright coverage, cutting maintenance costs 20%.</li>
                         <li>Engineered GenAI-powered messaging with real-time LLM token streaming, bot-vs-human detection, branded animations, layout stabilization and reduced-motion support.</li>
                         <li>Cut messaging load time <strong>44% (9s → 5s)</strong> through resource preloading and eliminating unnecessary asset requests.</li>
-                        <li>Primary accessibility engineer — delivered <strong>WCAG 2.2 / ADA</strong> compliance and cleared audit blockers for Tier-1 clients.</li>
+                        <li>Primary accessibility engineer: delivered <strong>WCAG 2.2 / ADA</strong> compliance and cleared audit blockers for Tier-1 clients.</li>
                         <li>Hardened security and reliability by fixing XSS/CSP vulnerabilities and adding secure message persistence across network drops and browser sessions.</li>
                         <li>Built an OpenTelemetry-powered observability tool for error and performance monitoring, speeding up RCA and on-call response.</li>
-                        <li>Migrated pipelines to GitLab CI/CD and GCP, mentored engineers through the move, and streamlined processes — lifting team productivity 30%.</li>
+                        <li>Migrated pipelines to GitLab CI/CD and GCP, mentored engineers through the move, and streamlined processes, lifting team productivity 30%.</li>
                     </ul>
-                    <ul class="chips chips-sm"><li>Vue 3</li><li>TypeScript</li><li>Jest</li><li>Playwright</li><li>OpenTelemetry</li><li>GCP</li></ul>
+                    <ul class="tags"><li>Vue 3</li><li>TypeScript</li><li>Jest</li><li>Playwright</li><li>OpenTelemetry</li><li>GCP</li></ul>
                 </li>
 
                 <li class="job">
@@ -97,13 +102,13 @@
                             <h3>Graduate Research Assistant</h3>
                             <span class="org">Bowling Green State University · Ohio</span>
                         </div>
-                        <span class="date mono">Aug 2019 — May 2021</span>
+                        <span class="date">Aug 2019 – May 2021</span>
                     </div>
                     <ul class="points">
                         <li>Applied deep learning to ~200k Android apps for security vetting on AWS.</li>
                         <li>Primary author of one paper and co-author of another on deep-learning-based Android app security (see <a href="#research">Research</a>).</li>
                     </ul>
-                    <ul class="chips chips-sm"><li>Python</li><li>Deep Learning</li><li>AWS</li></ul>
+                    <ul class="tags"><li>Python</li><li>Deep Learning</li><li>AWS</li></ul>
                 </li>
 
                 <li class="job">
@@ -112,12 +117,12 @@
                             <h3>Software Engineering Intern</h3>
                             <span class="org">Senecio Corporation · Ohio</span>
                         </div>
-                        <span class="date mono">May 2020 — Aug 2020</span>
+                        <span class="date">May 2020 – Aug 2020</span>
                     </div>
                     <ul class="points">
                         <li>Built a React/Redux app with Django APIs and automated deployment with Docker and AWS.</li>
                     </ul>
-                    <ul class="chips chips-sm"><li>React</li><li>Redux</li><li>Django</li><li>Docker</li><li>AWS</li></ul>
+                    <ul class="tags"><li>React</li><li>Redux</li><li>Django</li><li>Docker</li><li>AWS</li></ul>
                 </li>
 
                 <li class="job">
@@ -126,108 +131,106 @@
                             <h3>Software Engineer &amp; Co-Founder</h3>
                             <span class="org">Togglecorp Solutions · Kathmandu, Nepal</span>
                         </div>
-                        <span class="date mono">Nov 2016 — Aug 2019</span>
+                        <span class="date">Nov 2016 – Aug 2019</span>
                     </div>
                     <ul class="points">
                         <li>Co-founded and led a software company delivering national and international projects.</li>
                         <li>Led <strong>DEEP</strong>, a humanitarian data analysis platform (React, Django); built a Mapbox dashboard for UKAID-funded <strong>DFID-DVS</strong>; engineered the UI for a stock market React Native app.</li>
                     </ul>
-                    <ul class="chips chips-sm"><li>React</li><li>React Native</li><li>Django</li><li>Mapbox</li></ul>
+                    <ul class="tags"><li>React</li><li>React Native</li><li>Django</li><li>Mapbox</li></ul>
                 </li>
             </ol>
         </section>
 
         <!-- Skills -->
         <section id="skills" class="section wrap">
-            <h2 class="section-title mono">&lt;Skills /&gt;</h2>
+            <h2 class="section-title">Skills</h2>
             <div class="skills-grid">
                 <div class="skill-group">
                     <h3>Languages</h3>
-                    <ul class="chips"><li>JavaScript</li><li>TypeScript</li><li>Python</li><li>HTML5</li><li>CSS3</li><li>Sass/SCSS</li></ul>
+                    <ul class="tags"><li>JavaScript</li><li>TypeScript</li><li>Python</li><li>HTML5</li><li>CSS3</li><li>Sass/SCSS</li></ul>
                 </div>
                 <div class="skill-group">
                     <h3>Frontend</h3>
-                    <ul class="chips"><li>Vue 3</li><li>React</li><li>Redux</li><li>Tailwind CSS</li><li>Design Systems</li><li>Component Libraries</li></ul>
+                    <ul class="tags"><li>Vue 3</li><li>React</li><li>Redux</li><li>Tailwind CSS</li><li>Design Systems</li><li>Component Libraries</li></ul>
                 </div>
                 <div class="skill-group">
                     <h3>Performance &amp; Testing</h3>
-                    <ul class="chips"><li>Jest</li><li>Playwright</li><li>Lighthouse</li><li>Web Performance</li></ul>
+                    <ul class="tags"><li>Jest</li><li>Playwright</li><li>Lighthouse</li><li>Web Performance</li></ul>
                 </div>
                 <div class="skill-group">
                     <h3>Accessibility &amp; Security</h3>
-                    <ul class="chips"><li>WCAG / ADA</li><li>VoiceOver</li><li>NVDA</li><li>JAWS</li><li>XSS Prevention</li><li>CSP</li></ul>
+                    <ul class="tags"><li>WCAG / ADA</li><li>VoiceOver</li><li>NVDA</li><li>JAWS</li><li>XSS Prevention</li><li>CSP</li></ul>
                 </div>
                 <div class="skill-group">
                     <h3>API &amp; Backend</h3>
-                    <ul class="chips"><li>REST</li><li>WebSockets</li><li>Node.js</li><li>Django</li><li>PostgreSQL</li><li>MySQL</li></ul>
+                    <ul class="tags"><li>REST</li><li>WebSockets</li><li>Node.js</li><li>Django</li><li>PostgreSQL</li><li>MySQL</li></ul>
                 </div>
                 <div class="skill-group">
                     <h3>Cloud &amp; DevOps</h3>
-                    <ul class="chips"><li>GCP</li><li>AWS</li><li>Docker</li><li>OpenTelemetry</li><li>Grafana</li><li>Kibana</li></ul>
+                    <ul class="tags"><li>GCP</li><li>AWS</li><li>Docker</li><li>OpenTelemetry</li><li>Grafana</li><li>Kibana</li></ul>
                 </div>
             </div>
         </section>
 
         <!-- Interests -->
-        <section id="interests" class="section wrap">
-            <h2 class="section-title mono">&lt;Interests /&gt;</h2>
+        <section id="interests" class="band band-yellow">
+            <div class="wrap">
+            <h2 class="section-title">Interests</h2>
             <div class="interests">
                 <div class="interest-col">
                     <h3>Things I geek out about</h3>
-                    <ul class="chips chips-accent">
+                    <ul class="big-list">
                         <li>Frontend architecture</li><li>UI/UX &amp; motion</li><li>Design systems</li><li>Accessibility</li><li>Web performance</li><li>AI-powered interfaces</li>
                     </ul>
                 </div>
                 <div class="interest-col">
                     <h3>Away from the keyboard</h3>
-                    <ul class="chips chips-accent">
-                        <li>🎵 Music</li><li>🎮 Esports</li><li>✈️ Travelling</li><li>🥾 Hiking</li><li>⚽ Football</li>
+                    <ul class="big-list">
+                        <li>Music</li><li>Esports</li><li>Travelling</li><li>Hiking</li><li>Football</li>
                     </ul>
                 </div>
+            </div>
             </div>
         </section>
 
         <!-- Projects -->
         <section id="projects" class="section wrap">
-            <h2 class="section-title mono">&lt;Projects /&gt;</h2>
+            <h2 class="section-title">Projects</h2>
             <div class="projects">
                 <article class="project">
-                    <div class="browser" aria-hidden="true"><span></span><span></span><span></span></div>
                     <img src="img/deep.gif" alt="DEEP platform demo" loading="lazy">
                     <div class="project-body">
                         <h3>DEEP</h3>
                         <p>A collaborative analysis platform for humanitarian crisis response, backed by OCHA, UNHCR, IFRC and others.</p>
-                        <ul class="chips chips-sm"><li>React</li><li>Django</li><li>Docker</li><li>AWS</li></ul>
+                        <ul class="tags"><li>React</li><li>Django</li><li>Docker</li><li>AWS</li></ul>
                         <a class="link" href="https://beta.thedeep.io/" target="_blank" rel="noopener">View app <span aria-hidden="true">→</span></a>
                     </div>
                 </article>
                 <article class="project">
-                    <div class="browser" aria-hidden="true"><span></span><span></span><span></span></div>
                     <img src="img/simana.gif" alt="Simana map game demo" loading="lazy">
                     <div class="project-body">
                         <h3>Simana</h3>
-                        <p>A map game for school students — guess the province or district before the timer runs out.</p>
-                        <ul class="chips chips-sm"><li>React</li><li>Django</li><li>Docker</li><li>AWS</li></ul>
+                        <p>A map game for school students: guess the province or district before the timer runs out.</p>
+                        <ul class="tags"><li>React</li><li>Django</li><li>Docker</li><li>AWS</li></ul>
                         <a class="link" href="https://simana.io/" target="_blank" rel="noopener">View app <span aria-hidden="true">→</span></a>
                     </div>
                 </article>
                 <article class="project">
-                    <div class="browser" aria-hidden="true"><span></span><span></span><span></span></div>
                     <img src="img/augvents.gif" alt="Augvents AR app demo" loading="lazy">
                     <div class="project-body">
                         <h3>Augvents</h3>
                         <p>An augmented reality app for finding nearby events in real time.</p>
-                        <ul class="chips chips-sm"><li>React</li><li>Node.js</li><li>Express</li><li>PostgreSQL</li></ul>
+                        <ul class="tags"><li>React</li><li>Node.js</li><li>Express</li><li>PostgreSQL</li></ul>
                         <a class="link" href="https://augvents.com/" target="_blank" rel="noopener">View app <span aria-hidden="true">→</span></a>
                     </div>
                 </article>
                 <article class="project">
-                    <div class="browser" aria-hidden="true"><span></span><span></span><span></span></div>
                     <div class="project-placeholder" aria-hidden="true">DVS</div>
                     <div class="project-body">
                         <h3>DFID-DVS</h3>
                         <p>A Mapbox dashboard tracking UKAID-funded DFID activities across Nepal.</p>
-                        <ul class="chips chips-sm"><li>React</li><li>Mapbox</li><li>Django</li></ul>
+                        <ul class="tags"><li>React</li><li>Mapbox</li><li>Django</li></ul>
                         <a class="link" href="https://dvs-nepal.org/" target="_blank" rel="noopener">View app <span aria-hidden="true">→</span></a>
                     </div>
                 </article>
@@ -236,53 +239,54 @@
 
         <!-- Research, Education, Awards -->
         <section id="research" class="section wrap">
-            <h2 class="section-title mono">&lt;Research &amp; Education /&gt;</h2>
+            <h2 class="section-title">Research &amp; Education</h2>
             <div class="edu-grid">
-                <div class="card">
+                <div class="col">
                     <h3>Publications</h3>
                     <ul class="plain">
-                        <li><strong>Leveraging Attention-Based Deep Neural Networks for Security Vetting of Android Applications</strong><span class="muted"> — primary author</span></li>
-                        <li>Deep-learning-based Android app security analysis<span class="muted"> — co-author, IEEE CNS 2020</span></li>
+                        <li><strong>Leveraging Attention-Based Deep Neural Networks for Security Vetting of Android Applications</strong><br><span class="muted">Primary author</span></li>
+                        <li>Deep-learning-based Android app security analysis<br><span class="muted">Co-author, IEEE CNS 2020</span></li>
                     </ul>
                 </div>
-                <div class="card">
+                <div class="col">
                     <h3>Education</h3>
                     <ul class="plain">
-                        <li><strong>MS Computer Science</strong> · GPA 4.0<br><span class="muted">Bowling Green State University · 2019 — 2021</span></li>
-                        <li><strong>BS Computer Engineering</strong> · GPA 3.9<br><span class="muted">Tribhuvan University, Nepal · 2012 — 2016</span></li>
+                        <li><strong>MS Computer Science</strong> · GPA 4.0<br><span class="muted">Bowling Green State University · <span class="nowrap">2019 – 2021</span></span></li>
+                        <li><strong>BS Computer Engineering</strong> · GPA 3.9<br><span class="muted">Tribhuvan University, Nepal · <span class="nowrap">2012 – 2016</span></span></li>
                     </ul>
                 </div>
-                <div class="card">
+                <div class="col">
                     <h3>Awards</h3>
                     <ul class="plain">
-                        <li>🏆 <strong>Winner</strong>, BGSU ACM Data Hackathon</li>
-                        <li>🎓 Helen &amp; Barney Wood Scholarship, BGSU</li>
+                        <li><strong>Winner</strong>, BGSU ACM Data Hackathon</li>
+                        <li>Helen &amp; Barney Wood Scholarship, BGSU</li>
                     </ul>
                 </div>
             </div>
         </section>
 
         <!-- Contact -->
-        <section id="contact" class="section wrap contact">
-            <h2 class="section-title mono">&lt;Contact /&gt;</h2>
-            <p class="contact-lead">Got an interface that needs to be faster, friendlier or more accessible? Let's talk.</p>
-            <div class="email-row">
-                <a class="email-link" href="mailto:pathak.prabes@gmail.com">pathak.prabes@gmail.com</a>
-                <button class="copy-btn mono" id="copy-email" type="button">copy</button>
-            </div>
-            <div class="social">
-                <a href="https://github.com/pprabesh" target="_blank" rel="noopener">GitHub</a>
-                <a href="https://gitlab.com/pprabesh" target="_blank" rel="noopener">GitLab</a>
-                <a href="https://www.linkedin.com/in/pprabesh/" target="_blank" rel="noopener">LinkedIn</a>
-                <a href="https://twitter.com/_pprabesh" target="_blank" rel="noopener">Twitter</a>
-                <a href="https://instagram.com/pprabesh" target="_blank" rel="noopener">Instagram</a>
+        <section id="contact" class="band band-orange">
+            <div class="wrap">
+                <h2 class="section-title">Contact</h2>
+                <p class="contact-lead">Got an interface that needs to be faster, friendlier or more accessible? Let's talk.</p>
+                <ul class="contact-list">
+                    <li><span>Email</span><a class="email-link" href="mailto:pathak.prabes@gmail.com">pathak.prabes@gmail.com</a><button class="copy" type="button" data-copy="pathak.prabes@gmail.com" data-label="email address" aria-label="Copy email address" title="Copy email address"><svg class="i-copy" viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M5.5 5.5h8v8h-8zM10.5 5.5v-3h-8v8h3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><svg class="i-done" viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2"/></svg></button></li>
+                    <li><span>GitHub</span><a href="https://github.com/pprabesh" target="_blank" rel="noopener">github.com/pprabesh</a><button class="copy" type="button" data-copy="https://github.com/pprabesh" data-label="GitHub link" aria-label="Copy GitHub link" title="Copy GitHub link"><svg class="i-copy" viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M5.5 5.5h8v8h-8zM10.5 5.5v-3h-8v8h3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><svg class="i-done" viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2"/></svg></button></li>
+                    <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/pprabesh/" target="_blank" rel="noopener">linkedin.com/in/pprabesh</a><button class="copy" type="button" data-copy="https://www.linkedin.com/in/pprabesh/" data-label="LinkedIn link" aria-label="Copy LinkedIn link" title="Copy LinkedIn link"><svg class="i-copy" viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M5.5 5.5h8v8h-8zM10.5 5.5v-3h-8v8h3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><svg class="i-done" viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2"/></svg></button></li>
+                </ul>
+                <p class="social">Also on
+                    <a href="https://gitlab.com/pprabesh" target="_blank" rel="noopener">GitLab</a>,
+                    <a href="https://twitter.com/_pprabesh" target="_blank" rel="noopener">Twitter</a> and
+                    <a href="https://instagram.com/pprabesh" target="_blank" rel="noopener">Instagram</a>
+                </p>
             </div>
         </section>
     </main>
 
     <footer class="footer wrap">
         <p>© <span id="year">2026</span> Prabesh Pathak · Hand-written HTML, CSS &amp; vanilla JS. No frameworks were harmed.</p>
-        <p class="hint mono">psst — press <kbd>⌘</kbd><kbd>K</kbd> or try <button type="button" class="linkish" id="inspect-hint">inspect mode</button></p>
+        <p class="hint">Psst, press <kbd>⌘</kbd><kbd>K</kbd> or try <button type="button" class="linkish" id="inspect-hint">inspect mode</button></p>
     </footer>
 
     <!-- Command palette -->
@@ -291,7 +295,7 @@
             <input id="palette-input" class="palette-input" type="text" placeholder="Type a command or jump to…" autocomplete="off" spellcheck="false"
                    role="combobox" aria-expanded="true" aria-controls="palette-list" aria-autocomplete="list">
             <ul id="palette-list" class="palette-list" role="listbox"></ul>
-            <div class="palette-foot mono"><span><kbd>↑</kbd><kbd>↓</kbd> navigate</span><span><kbd>↵</kbd> select</span><span><kbd>esc</kbd> close</span></div>
+            <div class="palette-foot"><span><kbd>↑</kbd><kbd>↓</kbd> navigate</span><span><kbd>↵</kbd> select</span><span><kbd>esc</kbd> close</span></div>
         </div>
     </dialog>
 
