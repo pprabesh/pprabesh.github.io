@@ -14,7 +14,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500..700&family=Hanken+Grotesk:wght@400..700&display=swap" rel="stylesheet">
     <!-- Change the ?v= values when styles.css or script.js change, so browsers fetch the new files -->
-    <link rel="stylesheet" href="styles.css?v=4c353569">
+    <link rel="stylesheet" href="styles.css?v=a1901081">
     <!-- Apply saved theme before paint to avoid a flash -->
     <script>
         try { var t = localStorage.getItem('site-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
@@ -83,7 +83,7 @@
                         <span class="date">Jul 2021 – Nov 2026</span>
                     </div>
                     <ul class="points">
-                        <li>Used AI coding agents (<strong>Claude Code</strong>) daily across the development lifecycle, applying specification-driven practices for reliable output.</li>
+                        <li>Used <strong>Claude Code</strong> daily across the software development lifecycle, from requirements and planning to coding, testing and code review.</li>
                         <li>Led the AI-accelerated <strong>Backbone.js → Vue 3</strong> migration, breaking legacy code into tasks suited to agentic tooling, with Jest/Playwright coverage. Cut maintenance costs 20%.</li>
                         <li>Engineered GenAI-powered messaging with real-time LLM token streaming, bot-vs-human detection, layout stabilization and reduced-motion support.</li>
                         <li>Architected multi-threaded web messaging infrastructure, scaling the web SDK from <strong>1 to 5 concurrent conversations</strong> with isolated session state across chat, surveys and voice/video.</li>
@@ -144,8 +144,20 @@
         <!-- Projects -->
         <section id="projects" class="section wrap">
             <h2 class="section-title">Projects</h2>
-            <h3 class="group-title">AI and RAG</h3>
+            <h3 class="group-title">AI agents and RAG</h3>
             <div class="ai-projects">
+                <article class="ai-project ai-featured">
+                    <img src="img/reparo.webp" alt="Reparo web app: a customer chat asking for a $400 refund, each step the agent takes, and a staff inbox waiting for approval" width="1440" height="860" loading="lazy">
+                    <div class="ai-body">
+                        <h4>Reparo</h4>
+                        <p class="ai-sub">Customer support agent with human approval, 2026</p>
+                        <ol class="flow" aria-label="How Reparo works"><li>Request</li><li>Rule check</li><li>Refund or human approval</li></ol>
+                        <p>Fixes order problems on its own when the rules allow it, and asks a person when they don't. Built for a made-up store.</p>
+                        <ul class="points"><li>Refund limits enforced in code, not in the prompt</li><li>Solved 95% of test chats across 20 unseen scenarios, at about $0.001 per chat</li><li>No money rule broken in 160 simulated chats, half of them attacks</li></ul>
+                        <ul class="tags"><li>Claude API</li><li>MCP</li><li>Human-in-the-loop</li><li>Evals</li><li>Python</li><li>FastAPI</li><li>React</li><li>TypeScript</li></ul>
+                        <a class="link" href="https://reparo-uvzr.onrender.com/" target="_blank" rel="noopener">Try the live demo <span aria-hidden="true">→</span></a>
+                    </div>
+                </article>
                 <article class="ai-project">
                     <h4>Vault</h4>
                     <p class="ai-sub">Permission-aware knowledge assistant, 2026</p>
@@ -153,6 +165,7 @@
                     <p>Answers questions over company documents and data, using only what the person asking is allowed to see.</p>
                     <ul class="points"><li>Vector RAG, text-to-SQL and tool use, with hybrid search</li><li>Role-based access enforced at retrieval</li><li>Prompt-injection defenses</li><li>Evals for accuracy and refusals</li></ul>
                     <ul class="tags"><li>RAG</li><li>Text-to-SQL</li><li>Tool use</li><li>RBAC</li><li>Evals</li></ul>
+                    <a class="link" href="https://github.com/pprabesh/vault" target="_blank" rel="noopener">View code <span aria-hidden="true">→</span></a>
                 </article>
                 <article class="ai-project">
                     <h4>InvoiceIQ</h4>
@@ -161,6 +174,7 @@
                     <p>Extracts invoice data and answers questions about it.</p>
                     <ul class="points"><li>Retrieval pipeline design</li><li>Context engineering</li><li>LLM orchestration</li></ul>
                     <ul class="tags"><li>RAG</li><li>LLMs</li><li>Context engineering</li></ul>
+                    <a class="link" href="https://github.com/pprabesh/invoiceiq" target="_blank" rel="noopener">View code <span aria-hidden="true">→</span></a>
                 </article>
             </div>
             <h3 class="group-title">Web and mobile</h3>
@@ -210,7 +224,7 @@
             <div class="skills-grid">
                 <div class="skill-group">
                     <h3>AI &amp; Agentic Engineering</h3>
-                    <ul class="tags"><li>Claude Code</li><li>Agentic Workflows</li><li>RAG</li><li>LLMs</li><li>Agent Orchestration</li><li>Context Engineering</li><li>Specification-Driven Development</li><li>Gemini</li></ul>
+                    <ul class="tags"><li>Claude Code</li><li>Agentic Workflows</li><li>RAG</li><li>LLMs</li><li>Agent Orchestration</li><li>MCP</li><li>LLM Evals</li><li>Human-in-the-Loop</li><li>Context Engineering</li><li>Specification-Driven Development</li><li>Gemini</li></ul>
                 </div>
                 <div class="skill-group">
                     <h3>Languages</h3>
@@ -222,7 +236,7 @@
                 </div>
                 <div class="skill-group">
                     <h3>API &amp; Backend</h3>
-                    <ul class="tags"><li>REST</li><li>WebSockets</li><li>Node.js</li><li>Django</li><li>PostgreSQL</li><li>MySQL</li></ul>
+                    <ul class="tags"><li>REST</li><li>WebSockets</li><li>Node.js</li><li>Django</li><li>FastAPI</li><li>PostgreSQL</li><li>MySQL</li></ul>
                 </div>
                 <div class="skill-group">
                     <h3>Cloud &amp; DevOps</h3>
@@ -320,6 +334,6 @@
     <div id="inspect-tip" class="inspect-tip mono" aria-hidden="true"></div>
     <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-    <script src="script.js?v=4c353569"></script>
+    <script src="script.js?v=a1901081"></script>
 </body>
 </html>
